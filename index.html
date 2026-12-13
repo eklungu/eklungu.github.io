@@ -371,7 +371,6 @@ document.getElementById('certs').innerHTML=certs.map(x=>`<span>${esc(x)}</span>`
 const f=document.getElementById('cform'),st=document.getElementById('fstatus');
 f.addEventListener('submit',async e=>{
   e.preventDefault();
-  if(f.action.includes('FORM_ID')){st.textContent='The contact form is being set up. Please reach me on LinkedIn for now.';return}
   const b=f.querySelector('button');b.disabled=true;st.textContent='Sending…';
   try{
     const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
