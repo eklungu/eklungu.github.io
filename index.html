@@ -45,7 +45,7 @@ nav .links a:hover{background:#ffffff14;color:#fff}
 
 /* hero */
 .hero{background:var(--navy);color:#fff;position:relative;overflow:hidden;padding-bottom:0}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
 .hero .txt{padding-bottom:clamp(40px,6vw,88px);align-self:center}
 .hero .role{font:600 16px "Red Hat Text",sans-serif;color:#ff8fb6;margin-bottom:14px}
 .hero h1{font-size:clamp(40px,6vw,68px);font-weight:900;letter-spacing:-.01em;margin-bottom:18px}
@@ -61,13 +61,13 @@ nav .links a:hover{background:#ffffff14;color:#fff}
 .figs b{display:block;font:900 clamp(28px,3.4vw,40px)/1 "Red Hat Display",sans-serif;color:#fff;margin-bottom:6px}
 .figs b span{color:var(--mag)}
 @media(max-width:520px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.pic{position:relative;align-self:end;justify-self:center;width:min(100%,480px)}
-.pic .disc{position:absolute;inset:auto 0 0 0;aspect-ratio:1;border-radius:50% 50% 0 0;background:radial-gradient(circle at 50% 35%,#2a4c9a,#13306e 70%)}
-.pic img{position:relative;border-radius:240px 240px 0 0;aspect-ratio:720/873;object-fit:cover;width:100%;box-shadow:0 -20px 60px #0007}
-.chip{position:absolute;background:#fff;color:#0e1a33;border-radius:14px;padding:10px 14px;font:600 14px/1.25 "Red Hat Text",sans-serif;box-shadow:0 10px 30px #0005;display:flex;gap:10px;align-items:center}
-.chip svg{flex:none}
-.chip.c1{left:-6%;top:22%}.chip.c2{right:-4%;top:52%}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero .txt{padding-bottom:0}.pic{width:min(100%,380px);margin-top:8px}.chip.c1{left:-2%}.chip.c2{right:-2%}}
+.pic{align-self:center;justify-self:center;display:flex;flex-direction:column;align-items:center;gap:22px;padding:clamp(24px,4vw,48px) 0}
+.ava{position:relative;width:clamp(200px,22vw,280px);aspect-ratio:1;border-radius:50%;padding:6px;background:conic-gradient(from 210deg,var(--mag),#7fb2ff,var(--mag));box-shadow:0 18px 50px #0008}
+.ava img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%;border:5px solid var(--navy)}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.chip{background:#fff;color:#0e1a33;border-radius:12px;padding:8px 12px;font:600 13.5px/1.25 "Red Hat Text",sans-serif;box-shadow:0 8px 24px #0005;display:flex;gap:8px;align-items:center}
+.chip svg{flex:none;width:24px;height:24px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero .txt{padding-bottom:48px}.pic{order:-1;padding:28px 0 0}.ava{width:170px}.chips{display:none}}
 
 /* about */
 .about .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
@@ -201,10 +201,11 @@ footer{background:#071637;color:#8fa0c9;font-size:14px;text-align:center;padding
       </div>
     </div>
     <div class="pic">
-      <div class="disc"></div>
-      <img src="photo.jpg" alt="Portrait of Emmanuel Kezias Lungu" width="720" height="873">
-      <div class="chip c1"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#0b1f4b"/><rect x="6" y="15" width="4" height="7" rx="1" fill="#7fb2ff"/><rect x="12" y="10" width="4" height="12" rx="1" fill="#7fb2ff"/><rect x="18" y="6" width="4" height="16" rx="1" fill="#e0115f"/></svg>Power BI dashboards</div>
-      <div class="chip c2"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#e0115f"/><path d="M8 14.5l4 4 8-9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Validated data</div>
+      <div class="ava"><img src="photo.jpg" alt="Portrait of Emmanuel Kezias Lungu" width="640" height="640"></div>
+      <div class="chips">
+      <div class="chip"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#0b1f4b"/><rect x="6" y="15" width="4" height="7" rx="1" fill="#7fb2ff"/><rect x="12" y="10" width="4" height="12" rx="1" fill="#7fb2ff"/><rect x="18" y="6" width="4" height="16" rx="1" fill="#e0115f"/></svg>Power BI dashboards</div>
+      <div class="chip"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#e0115f"/><path d="M8 14.5l4 4 8-9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Validated data</div>
+      </div>
     </div>
   </div>
 </header>
