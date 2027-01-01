@@ -323,7 +323,7 @@ const skills=[
 ['ai','Artificial intelligence','AI ready and self-taught. I use AI tools daily, with prompt engineering, to clean and analyse large datasets, write code and formulas, check validations, create presentations and write reports faster.',['Generative AI','Agentic AI','Prompt engineering','AI-assisted analysis','Automation']]];
 document.getElementById('sgrid').innerHTML=skills.map(([i,t,d,tg])=>`<div class="sk"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">${ico[i]}</svg></div><h3>${esc(t)}</h3><p>${esc(d)}</p><div class="tags">${tg.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
 
-const tools=[['Microsoft Excel',96,1],['DHIS2',94,1],['ODK / KoboCollect',92,1],['Power Query',91,1],['Power Pivot',90,1],['AI (prompt engineering)',89,1],['Power BI',87],['SQL',85],['Apps Script / web',80],['Data Studio (Looker Studio)',72]];
+const tools=[['Microsoft Excel',96,1],['DHIS2',94,1],['ODK / KoboCollect',92,1],['Power Query',91,1],['Power Pivot',90,1],['Prompt Engineering and AI Communication',89,1],['AI Agent Development',88,1],['Power BI',87],['SQL',85],['Apps Script / web',80],['Data Studio (Looker Studio)',72]];
 document.getElementById('bars').innerHTML=tools.map(([n,w,h])=>`<div class="bar${h?' hi':''}"><span>${esc(n)}</span><i style="--w:${w}%"></i></div>`).join('');
 
 /* project art: stylised dashboard drawings, no real figures */
